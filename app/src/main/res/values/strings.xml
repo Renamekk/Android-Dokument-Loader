@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Convertor</string>
+    <string name="open_with_label">Открыть в Convertor</string>
+
+    <!-- Home -->
+    <string name="home_title">Convertor</string>
+    <string name="home_subtitle">PDF и документы Word</string>
+    <string name="action_open">Открыть</string>
+    <string name="action_create">Создать</string>
+    <string name="action_convert">Конвертировать</string>
+    <string name="recent_title">Последние документы</string>
+    <string name="recent_empty">Здесь появятся документы, которые вы открывали</string>
+    <string name="recent_forget">Убрать из списка</string>
+    <string name="recent_forgotten">Запись удалена. Файл остался на месте.</string>
+    <string name="create_docx">Новый документ Word (DOCX)</string>
+    <string name="create_pdf">Новый пустой PDF</string>
+    <string name="create_title">Что создать?</string>
+    <string name="create_action">Создать</string>
+
+    <!-- Home cards -->
+    <string name="card_create_docx">Создать DOCX</string>
+    <string name="card_create_pdf">Создать PDF</string>
+    <string name="card_scan">Сканировать</string>
+    <string name="card_scan_subtitle">Камера или импорт из галереи, обрезка, OCR</string>
+    <string name="card_open">Открыть документ</string>
+    <string name="card_open_subtitle">PDF или DOCX</string>
+    <string name="card_convert">Конвертировать</string>
+    <string name="card_convert_subtitle">PDF ↔ DOCX, изображения</string>
+    <string name="recent_details">Сведения о файле</string>
+    <string name="detail_name">Название</string>
+    <string name="detail_format">Формат</string>
+    <string name="detail_size">Размер</string>
+    <string name="detail_opened">Последнее открытие</string>
+    <string name="detail_location">Расположение</string>
+    <string name="pdf_setup_title">Новый PDF</string>
+    <string name="pdf_setup_size">Размер страницы</string>
+    <string name="pdf_setup_orientation">Ориентация</string>
+    <string name="pdf_setup_portrait">Книжная</string>
+    <string name="pdf_setup_landscape">Альбомная</string>
+
+    <!-- Scanner -->
+    <string name="scan_title">Сканер</string>
+    <string name="scan_retake_title">Пересъёмка страницы</string>
+    <string name="scan_importing">Импортируем изображения…</string>
+    <string name="scan_torch">Фонарик</string>
+    <string name="scan_auto_capture">Автосъёмка</string>
+    <string name="scan_hint_capturing">Снимаем…</string>
+    <string name="scan_hint_dark">Недостаточно света</string>
+    <string name="scan_hint_not_found">Границы документа не найдены — расположите документ внутри рамки</string>
+    <string name="scan_hint_closer">Поднесите камеру ближе</string>
+    <string name="scan_hint_hold_still">Удерживайте телефон неподвижно</string>
+    <string name="scan_hint_auto_ready">Держите ровно — сейчас снимем автоматически</string>
+    <string name="scan_hint_ready">Документ найден — нажмите кнопку съёмки</string>
+    <string name="scan_permission_rationale">Для съёмки документов нужен доступ к камере. Кадры обрабатываются только на устройстве.</string>
+    <string name="scan_permission_denied">Доступ к камере не предоставлен. Разрешите доступ или импортируйте изображения из галереи.</string>
+    <string name="scan_grant_camera">Разрешить камеру</string>
+    <string name="scan_import_gallery">Импорт из галереи</string>
+    <string name="scan_gallery_label">Галерея</string>
+    <string name="scan_done">Готово</string>
+    <string name="scan_discard_title">Отменить сканирование?</string>
+    <string name="scan_discard_message">Отснятые страницы будут удалены.</string>
+    <string name="scan_discard_confirm">Удалить страницы</string>
+    <string name="scan_keep_pages">К страницам</string>
+    <string name="scan_review_title">Скан</string>
+    <string name="scan_no_pages">Нет отснятых страниц</string>
+    <string name="scan_add_page">Добавить страницу</string>
+    <string name="scan_prev_page">Предыдущая страница</string>
+    <string name="scan_next_page">Следующая страница</string>
+    <string name="scan_crop_rotate">Обрезать</string>
+    <string name="scan_filters">Фильтры</string>
+    <string name="scan_extract_text">Текст</string>
+    <string name="scan_export">Экспорт</string>
+    <string name="filter_original">Оригинал</string>
+    <string name="filter_auto">Авто</string>
+    <string name="filter_color">Цвет</string>
+    <string name="filter_gray">Серый</string>
+    <string name="filter_bw">Чёрно-белый</string>
+    <string name="scan_brightness">Яркость</string>
+    <string name="scan_contrast">Контраст</string>
+    <string name="scan_reset_adjust">Сбросить</string>
+    <string name="scan_ocr_this_page">Распознать страницу</string>
+    <string name="scan_ocr_again">Распознать заново</string>
+    <string name="scan_ocr_all_pages">Все страницы</string>
+    <string name="scan_ocr_hint">Текст можно исправить прямо здесь — правки попадут в экспортируемый DOCX.</string>
+    <string name="scan_ocr_explain">Распознавание работает без интернета и поддерживает русский и английский языки.</string>
+    <string name="scan_copy_text">Копировать</string>
+    <string name="scan_retake">Переснять</string>
+    <string name="scan_move_left">← Раньше</string>
+    <string name="scan_move_right">Позже →</string>
+    <string name="scan_delete_page_title">Удалить страницу?</string>
+    <string name="scan_crop_title">Обрезка и перспектива</string>
+    <string name="scan_crop_hint">Перетащите углы так, чтобы рамка совпала с краями листа.</string>
+    <string name="scan_crop_auto">Автоматически</string>
+    <string name="scan_crop_full">Весь кадр</string>
+    <string name="scan_export_title">Экспорт скана</string>
+    <string name="scan_export_pdf">Обычный PDF</string>
+    <string name="scan_export_pdf_desc">Страницы как изображения. Быстро, без распознавания.</string>
+    <string name="scan_export_pdf_searchable">PDF с поиском по тексту</string>
+    <string name="scan_export_pdf_searchable_desc">Поверх изображений добавляется невидимый распознанный текст: документ можно искать и копировать. Медленнее.</string>
+    <string name="scan_export_docx">DOCX (редактируемый текст)</string>
+    <string name="scan_export_docx_desc">Документ Word из распознанного текста. Оформление исходной страницы не сохраняется.</string>
+    <string name="scan_export_done_title">Экспорт завершён</string>
+    <string name="scan_export_done_message">Файл «%1$s» готов. Что сделать дальше?</string>
+    <string name="scan_open_result">Открыть в Convertor</string>
+    <string name="scan_to_home">На главный экран</string>
+    <string name="scan_exporting_pdf">Создаём PDF…</string>
+    <string name="scan_exporting_searchable">Создаём PDF с текстовым слоем…</string>
+    <string name="scan_exporting_docx">Создаём DOCX…</string>
+
+    <!-- Common actions -->
+    <string name="save">Сохранить</string>
+    <string name="save_as">Сохранить как…</string>
+    <string name="save_copy">Сохранить копию…</string>
+    <string name="undo">Отменить</string>
+    <string name="redo">Повторить</string>
+    <string name="search">Поиск</string>
+    <string name="replace">Заменить</string>
+    <string name="replace_all">Заменить все</string>
+    <string name="cancel">Отмена</string>
+    <string name="close">Закрыть</string>
+    <string name="ok">ОК</string>
+    <string name="delete">Удалить</string>
+    <string name="share">Поделиться</string>
+    <string name="print">Печать</string>
+    <string name="back">Назад</string>
+    <string name="more">Ещё</string>
+    <string name="done">Готово</string>
+    <string name="continue_action">Продолжить</string>
+    <string name="retry">Повторить</string>
+
+    <!-- Modes -->
+    <string name="mode_view">Просмотр</string>
+    <string name="mode_edit">Редактирование</string>
+    <string name="mode_switch_to_edit">Перейти к редактированию</string>
+    <string name="mode_switch_to_view">Вернуться к просмотру</string>
+
+    <!-- Status -->
+    <string name="status_saved">Сохранено</string>
+    <string name="status_unsaved">Не сохранено</string>
+    <string name="status_readonly">Только для чтения</string>
+    <string name="status_opening">Открываем документ…</string>
+    <string name="status_saving">Сохраняем…</string>
+    <string name="status_converting">Конвертируем…</string>
+    <string name="status_recognizing">Распознаём текст…</string>
+    <string name="status_page">Страница %1$d из %2$d</string>
+
+    <!-- Dialogs -->
+    <string name="unsaved_title">Сохранить изменения?</string>
+    <string name="unsaved_message">В документе есть несохранённые изменения. Что сделать?</string>
+    <string name="unsaved_discard">Не сохранять</string>
+    <string name="draft_title">Восстановить черновик?</string>
+    <string name="draft_message">Приложение закрылось, не сохранив документ «%1$s». Восстановить последнюю версию?</string>
+    <string name="draft_restore">Восстановить</string>
+    <string name="draft_discard">Удалить черновик</string>
+    <string name="overwrite_title">Заменить файл?</string>
+    <string name="overwrite_message">Файл «%1$s» уже существует. Заменить его?</string>
+    <string name="confirm_delete_page">Удалить страницу %1$d? Это действие можно отменить до сохранения.</string>
+    <string name="password_title">Документ защищён</string>
+    <string name="password_message">Введите пароль, чтобы открыть документ.</string>
+    <string name="password_hint">Пароль</string>
+    <string name="password_wrong">Неверный пароль</string>
+    <string name="readonly_title">Файл нельзя изменить</string>
+    <string name="readonly_message">У приложения нет прав на запись в этот файл. Документ открыт только для чтения — используйте «Сохранить как».</string>
+
+    <!-- Errors -->
+    <string name="error_title">Не удалось выполнить</string>
+    <string name="error_unsupported">Этот формат не поддерживается. Convertor работает с PDF, DOC и DOCX.</string>
+    <string name="error_corrupted">Файл повреждён и не может быть открыт. Попробуйте другой файл или восстановите его из резервной копии.</string>
+    <string name="error_too_large">Документ слишком большой для обработки на этом устройстве.</string>
+    <string name="error_source_unavailable">Доступ к файлу потерян. Откройте его заново.</string>
+    <string name="error_permission">Изменение запрещено настройками документа.</string>
+    <string name="error_cancelled">Операция отменена.</string>
+    <string name="error_edit_impossible">Этот фрагмент нельзя изменить безопасно.</string>
+    <string name="error_verification">Результат не прошёл проверку. Оригинал не изменён.</string>
+    <string name="error_io">Ошибка чтения или записи.</string>
+
+    <!-- Warnings -->
+    <string name="warnings_title">Обратите внимание</string>
+    <string name="warning_font_substituted">Для нового текста подобран другой шрифт: в исходном шрифте нет нужных символов.</string>
+    <string name="warning_scanned">В документе нет текстового слоя — это скан. Чтобы редактировать текст, выполните распознавание.</string>
+    <string name="warning_ocr">Текст распознан по изображению и может содержать ошибки. Проверьте результат.</string>
+    <string name="warning_layout">Сложная вёрстка может отличаться от оригинала.</string>
+    <string name="warning_signature">Документ подписан электронной подписью. Любое изменение сделает подпись недействительной.</string>
+    <string name="warning_text_not_editable">Этот текст нельзя изменить: он преобразован в кривые или использует неподдерживаемый шрифт. Доступны аннотации, новый текст и операции со страницами.</string>
+    <string name="warning_doc_write_back">Обратная запись в формат DOC невозможна. Сохраните результат как DOCX или PDF — исходный файл останется без изменений.</string>
+    <string name="warning_unsupported_content">Часть содержимого не поддерживается редактором, но сохраняется без изменений.</string>
+    <string name="warning_macros">В документе есть макросы. Они не выполняются и не переносятся.</string>
+    <string name="warning_image_dropped">Изображения из этого формата не переносятся.</string>
+    <string name="warning_permissions">Настройки документа ограничивают изменение.</string>
+
+    <!-- PDF editor sections -->
+    <string name="section_edit">Правка</string>
+    <string name="section_annotate">Аннотации</string>
+    <string name="section_view">Вид</string>
+    <string name="section_convert">Конвертация</string>
+    <string name="section_more">Ещё</string>
+    <string name="pdf_tool_select_text">Выбрать текст</string>
+    <string name="pdf_tool_add_text">Добавить текст</string>
+    <string name="pdf_tool_replace">Заменить текст</string>
+    <string name="pdf_edit_block">Изменить текст</string>
+    <string name="pdf_edit_block_note">«Заменить» переписывает исходный текст документа. Если структура PDF не позволяет сделать это безопасно, используйте «Поверх»: исходная область будет закрашена, а исправленный текст добавлен сверху.</string>
+    <string name="pdf_apply_replace">Заменить</string>
+    <string name="pdf_apply_overlay">Поверх</string>
+    <string name="pdf_place_text">Разместить</string>
+    <string name="pdf_place_text_hint">Перетащите текст на нужное место и нажмите «Разместить»</string>
+    <string name="pdf_hint_select_text">Нажмите на строку текста, чтобы выбрать её</string>
+    <string name="pdf_hint_add_text">Нажмите на страницу в месте вставки текста</string>
+    <string name="pdf_hint_edit_default">Выберите инструмент: изменение, добавление или замена текста</string>
+    <string name="pdf_hint_pen">Рисуйте пальцем; затем нажмите «Готово»</string>
+    <string name="pdf_hint_markup">Проведите по тексту, чтобы применить выделение</string>
+    <string name="pdf_hint_note">Нажмите на страницу, чтобы добавить заметку</string>
+    <string name="pdf_hint_shape">Проведите по странице, чтобы нарисовать фигуру</string>
+    <string name="pdf_hint_eraser">Нажмите на аннотацию, чтобы удалить её</string>
+    <string name="pdf_hint_annotate_default">Выберите инструмент аннотирования</string>
+    <string name="pdf_matches">Совпадений: %1$d</string>
+    <string name="view_fit_width">По ширине</string>
+    <string name="view_fit_page">Страница целиком</string>
+    <string name="view_night">Ночной режим</string>
+    <string name="view_single_page">По одной странице</string>
+    <string name="pdf_go">Перейти</string>
+    <string name="pdf_page_number_of">Номер (1–%1$d)</string>
+    <string name="pdf_convert_explain">Документ можно преобразовать в другой формат. Доступные направления и ограничения показаны на экране конвертации. Всё выполняется на устройстве, без интернета.</string>
+    <string name="pdf_convert_open">Открыть конвертер</string>
+    <string name="pdf_more_hint">Сохранение, печать и «Поделиться» находятся в верхней панели.</string>
+    <string name="pdf_doc_info">Файл: %1$s · страниц: %2$d</string>
+    <string name="pdf_pages_hint">Нажмите — выбрать, ещё раз — перейти. Долгое нажатие и перетаскивание меняет порядок.</string>
+    <string name="pdf_order_apply">Применить порядок</string>
+    <string name="pdf_order_reset">Сбросить порядок</string>
+    <string name="pdf_page_from_image">Страница из фото</string>
+    <string name="tool_pen">Перо</string>
+    <string name="tool_eraser">Ластик</string>
+    <string name="tool_rect">Прямоугольник</string>
+    <string name="tool_circle">Круг</string>
+    <string name="tool_line">Линия</string>
+    <string name="tool_arrow">Стрелка</string>
+    <string name="tool_width">Толщина</string>
+
+    <!-- PDF editor -->
+    <string name="pdf_pages">Страницы</string>
+    <string name="pdf_thumbnails">Миниатюры</string>
+    <string name="pdf_go_to_page">Перейти к странице</string>
+    <string name="pdf_page_number">Номер страницы</string>
+    <string name="tool_select">Выделение</string>
+    <string name="tool_text">Текст</string>
+    <string name="tool_highlight">Маркер</string>
+    <string name="tool_underline">Подчёркивание</string>
+    <string name="tool_strikeout">Зачёркивание</string>
+    <string name="tool_draw">Рисование</string>
+    <string name="tool_note">Заметка</string>
+    <string name="tool_shape">Фигура</string>
+    <string name="tool_image">Изображение</string>
+    <string name="tool_redact">Скрыть навсегда</string>
+    <string name="tool_signature">Подпись от руки</string>
+    <string name="page_add">Добавить страницу</string>
+    <string name="page_delete">Удалить страницу</string>
+    <string name="page_rotate">Повернуть</string>
+    <string name="page_duplicate">Дублировать</string>
+    <string name="page_move">Переместить</string>
+    <string name="pdf_merge">Объединить PDF</string>
+    <string name="pdf_split">Разделить PDF</string>
+    <string name="pdf_extract">Извлечь страницы</string>
+    <string name="pdf_protect">Защитить паролем</string>
+    <string name="pdf_form_fill">Заполнить форму</string>
+    <string name="redact_title">Необратимое удаление</string>
+    <string name="redact_message">Текст «%1$s» будет удалён из документа без возможности восстановления. Продолжить?</string>
+    <string name="signature_hint">Распишитесь пальцем в поле ниже</string>
+    <string name="signature_note">Это рукописный рисунок, а не криптографическая электронная подпись.</string>
+
+    <!-- DOCX editor -->
+    <string name="docx_heading">Заголовок</string>
+    <string name="docx_body">Обычный текст</string>
+    <string name="docx_bold">Полужирный</string>
+    <string name="docx_italic">Курсив</string>
+    <string name="docx_underline">Подчёркнутый</string>
+    <string name="docx_strike">Зачёркнутый</string>
+    <string name="docx_align_left">По левому краю</string>
+    <string name="docx_align_center">По центру</string>
+    <string name="docx_align_right">По правому краю</string>
+    <string name="docx_align_justify">По ширине</string>
+    <string name="docx_list_bullet">Маркированный список</string>
+    <string name="docx_list_number">Нумерованный список</string>
+    <string name="docx_page_break">Разрыв страницы</string>
+    <string name="docx_insert_table">Вставить таблицу</string>
+    <string name="docx_insert_image">Вставить изображение</string>
+    <string name="docx_insert_link">Вставить ссылку</string>
+    <string name="docx_add_paragraph">Новый абзац</string>
+    <string name="docx_delete_paragraph">Удалить абзац</string>
+    <string name="docx_font_size">Размер шрифта</string>
+    <string name="docx_text_color">Цвет текста</string>
+    <string name="docx_edit_paragraph">Изменить абзац</string>
+    <string name="docx_table_row_add">Добавить строку</string>
+    <string name="docx_table_row_delete">Удалить строку</string>
+    <string name="docx_table_col_add">Добавить столбец</string>
+    <string name="docx_table_col_delete">Удалить столбец</string>
+    <string name="docx_image_label">Изображение</string>
+    <string name="docx_table_label">Таблица %1$d×%2$d</string>
+    <string name="link_url">Адрес ссылки</string>
+    <string name="link_text">Текст ссылки</string>
+    <string name="docx_section_format">Формат</string>
+    <string name="docx_section_insert">Вставка</string>
+    <string name="docx_section_search">Поиск</string>
+    <string name="docx_section_export">Экспорт</string>
+    <string name="docx_format_no_selection">Нажмите на абзац в документе, чтобы применить форматирование</string>
+    <string name="docx_replace_current">Заменить это</string>
+    <string name="docx_export_explain">Документ можно экспортировать в PDF: текст, заголовки, списки, таблицы и изображения будут перенесены. Всё выполняется на устройстве.</string>
+    <string name="docx_export_pdf">Экспорт в PDF</string>
+    <string name="docx_table_rows">Строк: %1$d</string>
+    <string name="docx_table_cols">Столбцов: %1$d</string>
+    <string name="docx_edit_cell">Текст ячейки</string>
+    <string name="docx_image_scale">Размер изображения: %1$d%%</string>
+    <string name="docx_image_apply_size">Применить размер</string>
+    <string name="docx_indent_less">Уменьшить отступ</string>
+    <string name="docx_indent_more">Увеличить отступ</string>
+
+    <!-- Convert -->
+    <string name="convert_title">Конвертация</string>
+    <string name="convert_source">Исходный файл</string>
+    <string name="convert_choose_source">Выбрать файл</string>
+    <string name="convert_target_format">Формат результата</string>
+    <string name="convert_pages_all">Все страницы</string>
+    <string name="convert_pages_range">Диапазон страниц</string>
+    <string name="convert_pages_from">С</string>
+    <string name="convert_pages_to">По</string>
+    <string name="convert_start">Конвертировать</string>
+    <string name="convert_ocr">Распознать текст (для сканов)</string>
+    <string name="convert_ocr_language">Языки распознавания: русский и английский</string>
+    <string name="convert_done">Готово: %1$s</string>
+    <string name="convert_batch">Пакетная конвертация</string>
+    <string name="convert_add_files">Добавить файлы</string>
+    <string name="convert_choose_images">Выбрать изображения</string>
+    <string name="convert_images_source">Изображения: %1$d шт.</string>
+    <string name="convert_target_images">Изображения (ZIP)</string>
+    <string name="convert_offline_note">Выполняется на устройстве, интернет не требуется.</string>
+    <string name="convert_dir_docx_pdf">DOCX → PDF: текст, заголовки, списки, таблицы и изображения переносятся. Сложная вёрстка может отличаться от оригинала.</string>
+    <string name="convert_dir_pdf_docx">PDF → DOCX: извлекаются текст и абзацы; точное расположение элементов и графика не сохраняются. Для сканов включите распознавание текста.</string>
+    <string name="convert_dir_pdf_images">PDF → изображения: каждая страница сохраняется как PNG в ZIP-архиве. Содержимое не меняется.</string>
+    <string name="convert_dir_images_pdf">Изображения → PDF: каждое изображение становится отдельной страницей с сохранением пропорций.</string>
+    <string name="convert_dir_doc">DOC → DOCX/PDF: текст и базовое форматирование переносятся; сложные элементы старого формата могут быть упрощены.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_open_document">Открыть документ</string>
+    <string name="cd_page_thumbnail">Миниатюра страницы %1$d</string>
+    <string name="cd_active_tool">Активный инструмент: %1$s</string>
+    <string name="cd_document_status">Состояние документа</string>
+    <string name="cd_progress">Выполняется операция</string>
+
+    <!-- Settings / about -->
+    <string name="settings">Настройки</string>
+    <string name="theme_system">Как в системе</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="about">О приложении</string>
+    <string name="about_offline">Все функции работают без интернета. Документы не покидают устройство.</string>
+    <string name="licenses">Сторонние компоненты</string>
+
+    <!-- ============ Convertor 2.0: adaptive UI, unified editor, scanner ============ -->
+
+    <!-- Shared -->
+    <string name="reset">Сброс</string>
+    <string name="apply">Применить</string>
+    <string name="edit">Редактировать</string>
+    <string name="copy">Копировать</string>
+    <string name="cut">Вырезать</string>
+    <string name="paste">Вставить</string>
+    <string name="format">Формат</string>
+    <string name="add">Добавить</string>
+    <string name="open_action">Открыть</string>
+    <string name="requires_internet">Требуется интернет</string>
+    <string name="works_offline">Работает без интернета</string>
+
+    <!-- Home -->
+    <string name="home_section_create">Создать</string>
+    <string name="home_section_tools">Инструменты</string>
+    <string name="card_create_docx_subtitle">Текстовый документ Word</string>
+    <string name="card_create_pdf_subtitle">Новый документ PDF</string>
+    <string name="tool_images_to_pdf">Фото в PDF</string>
+    <string name="tool_images_to_pdf_subtitle">Соберите PDF из изображений</string>
+    <string name="recent_actions_title">Что сделать с файлом?</string>
+    <string name="recent_forget_title">Убрать «%1$s» из списка?</string>
+    <string name="recent_forget_message">Запись исчезнет из списка последних документов. Сам файл останется на устройстве.</string>
+    <string name="recent_forget_confirm">Убрать из списка</string>
+    <string name="recent_delete_file">Удалить файл с устройства</string>
+    <string name="delete_file_title">Удалить файл «%1$s»?</string>
+    <string name="delete_file_message">Файл будет удалён с устройства. Отменить это действие нельзя.</string>
+    <string name="file_deleted">Файл удалён</string>
+    <string name="file_delete_failed">Не удалось удалить файл. Удалите его через файловый менеджер.</string>
+
+    <!-- Scanner -->
+    <string name="scan_hint_found">Документ найден</string>
+    <string name="scan_hint_motion">Слишком сильное движение</string>
+    <string name="scan_hint_blurry">Кадр смазан, держите ровнее</string>
+    <string name="scan_auto_on">Авто вкл.</string>
+    <string name="scan_auto_off">Авто выкл.</string>
+    <string name="scan_auto_hint">Автосъёмка выключена — снимайте кнопкой</string>
+    <string name="scan_auto_timeout">Автосъёмка не сработала. Нажмите кнопку съёмки.</string>
+    <string name="scan_shutter">Снять</string>
+    <string name="scan_page_next">Следующая страница: %1$d</string>
+    <string name="scan_crop_reset">Сбросить</string>
+    <string name="scan_export_saved">Готово</string>
+
+    <!-- Unified editor -->
+    <string name="editor_title_new_docx">Новый документ</string>
+    <string name="editor_title_new_pdf">Новый PDF</string>
+    <string name="editor_tab_format">Формат</string>
+    <string name="editor_tab_insert">Вставка</string>
+    <string name="editor_tab_find">Поиск</string>
+    <string name="editor_tab_pages">Страницы</string>
+    <string name="editor_tab_more">Ещё</string>
+    <string name="editor_edit_text">Редактировать текст</string>
+    <string name="editor_size_up">Увеличить размер шрифта</string>
+    <string name="editor_size_down">Уменьшить размер шрифта</string>
+    <string name="editor_delete_block">Удалить</string>
+    <string name="editor_hint_select">Нажмите на абзац, чтобы выбрать его</string>
+    <string name="editor_hint_editing">Нажмите «Готово», когда закончите</string>
+    <string name="editor_add_paragraph">Новый абзац</string>
+    <string name="editor_insert_image">Изображение</string>
+    <string name="editor_insert_table">Таблица</string>
+    <string name="editor_insert_page_break">Разрыв страницы</string>
+    <string name="editor_find_hint">Что найти</string>
+    <string name="editor_replace_hint">Чем заменить</string>
+    <string name="editor_no_matches">Совпадений нет</string>
+    <string name="editor_match_counter">%1$d из %2$d</string>
+    <string name="editor_replace_here">Заменить это</string>
+    <string name="editor_font_size">Размер шрифта</string>
+    <string name="editor_line_spacing">Междустрочный интервал</string>
+    <string name="editor_space_after">Отступ после абзаца</string>
+    <string name="editor_color_black">Чёрный</string>
+    <string name="editor_color_red">Красный</string>
+    <string name="editor_color_blue">Синий</string>
+    <string name="editor_color_green">Зелёный</string>
+    <string name="editor_color_orange">Оранжевый</string>
+    <string name="editor_color_gray">Серый</string>
+    <string name="editor_heading_none">Обычный текст</string>
+    <string name="editor_heading_level">Заголовок %1$d</string>
+    <string name="editor_page_of">Страница %1$d из %2$d</string>
+    <string name="editor_zoom_in">Крупнее</string>
+    <string name="editor_zoom_out">Мельче</string>
+    <string name="editor_fit_width">По ширине</string>
+    <string name="editor_table_dialog">Вставить таблицу</string>
+    <string name="editor_table_rows">Строк</string>
+    <string name="editor_table_cols">Столбцов</string>
+    <string name="editor_empty_block">Пустой абзац</string>
+    <string name="editor_draft_saved">Черновик сохранён</string>
+    <string name="editor_delete_block_title">Удалить абзац?</string>
+    <string name="editor_delete_block_message">Выбранный текстовый блок будет удалён. Действие можно отменить кнопкой «Отменить».</string>
+    <string name="editor_copied">Скопировано</string>
+
+    <!-- PDF: open as is or convert -->
+    <string name="pdf_open_choice_title">Как открыть PDF?</string>
+    <string name="pdf_open_choice_message">Документ «%1$s» можно просто просмотреть или сделать текст редактируемым.</string>
+    <string name="pdf_open_as_is">Просмотр и разметка</string>
+    <string name="pdf_open_as_is_desc">Открыть оригинал без изменений: чтение, аннотации, страницы, поиск.</string>
+    <string name="pdf_open_editable">Редактировать текст</string>
+    <string name="pdf_open_editable_desc">Преобразовать страницы в редактируемые абзацы. Оригинал не изменяется, результат сохраняется как новый файл.</string>
+    <string name="pdf_converting">Преобразование PDF в редактируемый вид</string>
+    <string name="pdf_convert_failed">Не удалось преобразовать PDF. Оригинал не изменён.</string>
+    <string name="pdf_convert_result_title">Документ готов к редактированию</string>
+    <string name="pdf_convert_result_message">Оригинал «%1$s» не изменён. Изменения будут сохранены в новый файл.</string>
+    <string name="pdf_convert_open_original">Открыть оригинал без преобразования</string>
+    <string name="save_as_new_file">Сохранить как новый файл</string>
+    <string name="save_new_file_note">Результат сохраняется отдельно, оригинал остаётся нетронутым.</string>
+
+    <!-- Editor status -->
+    <string name="status_layout">Разметка документа…</string>
+    <string name="status_building_pdf">Сборка PDF…</string>
+    <!-- Short captions for the dense bottom toolbar; the block menu keeps the long ones -->
+    <string name="fmt_bold">Жирный</string>
+    <string name="fmt_italic">Курсив</string>
+    <string name="fmt_underline">Подчёрк.</string>
+    <string name="fmt_strike">Зачёрк.</string>
+    <string name="fmt_bigger">Крупнее</string>
+    <string name="fmt_smaller">Мельче</string>
+    <string name="fmt_align_left">Слева</string>
+    <string name="fmt_align_center">По центру</string>
+    <string name="fmt_align_right">Справа</string>
+    <string name="fmt_align_justify">По ширине</string>
+    <string name="fmt_bullets">Маркеры</string>
+    <string name="fmt_numbers">Нумерация</string>
+    <string name="fmt_indent_less">Отступ −</string>
+    <string name="fmt_indent_more">Отступ +</string>
+    <!-- Scanner flow -->
+    <string name="scan_next_sheet">Готовьте следующий лист</string>
+    <string name="scan_batch_counter">Сканов: %1$d</string>
+    <string name="scan_next">Далее</string>
+    <string name="scan_add_more">Добавить ещё</string>
+    <string name="scan_edit_page">Изменить</string>
+    <string name="scan_processing">Обработка…</string>
+    <string name="scan_point_at_document">Наведите камеру на документ</string>
+
+    <!-- Conversion settings -->
+    <string name="convert_settings">Настройки конвертации</string>
+    <string name="convert_from_to">Что получится</string>
+    <string name="convert_pages_setting">Страницы</string>
+    <string name="convert_pages_all_short">Все</string>
+    <string name="convert_pages_selected">%1$s–%2$s</string>
+    <string name="convert_pages_dialog">Диапазон страниц</string>
+    <string name="convert_pages_dialog_hint">Оставьте поля пустыми, чтобы конвертировать весь документ.</string>
+    <string name="convert_ocr_short">Распознавание</string>
+    <string name="convert_ocr_on">Включено</string>
+    <string name="convert_ocr_off">Выключено</string>
+    <string name="convert_result_kind">Результат</string>
+    <string name="convert_result_document">Документ</string>
+    <string name="convert_result_images">Изображения</string>
+    <string name="convert_quality">Качество</string>
+    <string name="convert_quality_high">Высокое</string>
+    <string name="convert_quality_normal">Обычное</string>
+    <string name="convert_change_source">Другой файл</string>
+    <string name="convert_result_ready">Готово</string>
+
+    <!-- Default app -->
+    <string name="default_app_title">Открывать документы в Convertor?</string>
+    <string name="default_app_message">Можно сделать Convertor приложением по умолчанию для PDF и Word. Android не разрешает приложению назначить себя самому — откроется системный экран, где нужно выбрать Convertor.</string>
+    <string name="default_app_open_settings">Открыть настройки</string>
+    <string name="default_app_later">Позже</string>
+    <string name="default_app_unavailable">На этом устройстве экран выбора приложений по умолчанию недоступен.</string>
+    <string name="convert_no_source">Файл не выбран</string>
+    <string name="convert_choose_images_short">Изображения</string>
+    <string name="convert_pick_hint">Выберите документ или изображения, чтобы продолжить.</string>
+</resources>

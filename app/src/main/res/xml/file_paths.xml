@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="shared" path="shared/" />
+    <cache-path name="exports" path="exports/" />
+    <files-path name="samples" path="samples/" />
+</paths>
